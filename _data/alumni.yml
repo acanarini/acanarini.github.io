@@ -1,22 +1,33 @@
+- name: Prof. Feike A. Dijkstra
+  duration: From July to December 2026
+  info: Visiting Professor from the University of Sydney
+
+- name: Sofia Rossi
+  duration: From April to December 2026
+  info: Bachelor student
+
+- name: Ada Elkatip
+  duration: From March 2026
+  info: Bachelor student
+
+- name: Sedef Aysin Bezirgan
+  duration: From March 2026
+  info: Bachelor student
+
 - name: Zhouyao He
   duration: From September 2025 to September 2026
   info: PhD student, visiting from China
 
 - name: Rebecca Conte
   duration: Bachelor student in the lab Summer/Fall 2025
-  info: Now Master Student at Univeristy of Trieste
-
+  info: Now Master Student at University of Trieste
 
 - name: Maria del Mar Lopez Rodriguez
   duration: From September to December 2025
   info: PhD student, visiting from the University of Granada (Spain)
 
 - name: Angela Peruzzi
-  photo: Angela.JPG
   info: Started April 2025. Master student in Global Change Ecology and SDGs. My research topic is about the effects of drought on soil microbial growth rate and CUE.
-  email: angela.peruzzi@studio.unibo.it
 
 - name: Linda Kentache
-  photo:
   info: Bachelor Student, started July 2025
-  email: linda.kentache@studio.unibo.it
