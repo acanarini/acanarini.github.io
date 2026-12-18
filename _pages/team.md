@@ -342,10 +342,14 @@ permalink: /team/
 {% for member in site.data.phd %}
 <div class="jumbotron">
 <div class="row">
+{% if member.photo %}
 <div class="col-sm-4">
   <img src="{{ site.url }}{{ site.baseurl }}/images/{{ member.photo }}" width="100%" style="max-width:250px"/>
 </div>
 <div class="col-sm-8 col-xs-12">
+{% else %}
+<div class="col-sm-12 col-xs-12">
+{% endif %}
   <h3>{{ member.name }}</h3>
   <i>{{ member.info }}</i><br>
   <div class="profile-links">
@@ -402,10 +406,14 @@ permalink: /team/
 {% for member in site.data.thesis %}
 <div class="jumbotron">
 <div class="row">
+{% if member.photo %}
 <div class="col-sm-4">
   <img src="{{ site.url }}{{ site.baseurl }}/images/{{ member.photo }}" width="100%" style="max-width:250px"/>
 </div>
 <div class="col-sm-8 col-xs-12">
+{% else %}
+<div class="col-sm-12 col-xs-12">
+{% endif %}
   <h3>{{ member.name }}</h3>
   <i>{{ member.info }}</i><br>
   <div class="profile-links">
